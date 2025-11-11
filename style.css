@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+header img{
+    width: 200px;
+}
+header a{
+    text-decoration: none;
+    color: #000;
+}
+header .active{
+    color: #1FC69D;
+}
+
+/* hero section */
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(image/WhatsApp\ Image\ 2025-10-24\ at\ 10.48.20\ AM.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.col{
+    width: 95vw;
+    height: 70vh;
+}
+
+.col h1{
+    font-weight: 600;
+    font-size: 5vw;
+    color: #fff;
+}
+.col p{
+    width: 50vw;
+    font-size: 25px;
+    line-height: 2;
+    color: #360778;
+}
+.col img{
+    width: 30vw;
+}
+
+/* Feature Section */
+.feature{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid red;
+}
+.row{
+    width: 95vw;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.col1{
+    display: flex;
+    /* justify-it: flex-start; */
+    align-items: end;
+    flex-direction: column;
+    position: relative;
+}
+.col1 img{
+    width: 200px;
+    z-index: 10;
+}
+.details{
+    width: 280px;
+    height: 280px;
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    top: 70%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.details p{
+    font-size: 20px;
+    color: #1FC69D;
+}
+.details b{
+    color: #360778;
+    font-size: 15px;
+}
+.details i{
+    display: block;
+    margin-bottom: 20px;
+    font-size: 50px;
+    color: #1FC69D;
+}
+
+.col1:hover .details{
+    background-color: #1FC69D;
+    color: #fff;
+}
+/* features section */
+.feature{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.row{
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* flex-direction: row; */
+}
+.col1{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    position: relative;
+}
+.col1 img{
+   width: 150px;
+   z-index: 10;
+}
+.details {
+    width: 200px;
+    height: 200px;
+    background-color: #b6ecdf;
+    border-radius: 10px;
+    position: absolute;
+    top: 80%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 8px;
+}
+.details p{
+    font-size: 15px;
+    color: #1fc69d
+}
+.details i {
+    display: block;
+    margin-bottom: 20px;
+    color: #1fc69d;
+}
+.csf{
+    color: blue;
+    font-size:40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+}
+#center-feature{
+    width: 100vw;
+    margin-top: 50px;
+}
+.center-feature2{
+    display: flex;
+    background-color: #1fc69d;
+    width: 100vw;
+    height: 80vh;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.second img {
+    width:40vw;
+    border-radius: 15px;
+    margin-right: 50px;
+}
+.first h3{
+    color: #fff;
+    margin-left: 30px;
+    font-size: 30px;
+    line-height: 30px;
+}
+.first p{
+    margin-left: 30px;
+    color: #fff;
+    line-height: 30px;
+}
+.can{
+    height: fit-content;
+}
+.card-holder{
+    width: 100vw;
+    height: 8ovh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.card-para h2{
+    font-size: 30px;
+    font-weight: bold;
+    color: #1fc69d;
+    line-height: 30px;
+}
+.card-para p{
+    font-size: 15px;
+    color: blueviolet;
+    line-height: 40px;
+    font-weight: bold;
+}
+.card-container img{
+    width: 90vw;
+    height: 60vh;
+}
+.card-para{
+    width: 40w;
+}
+.phone-holder{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #1fc69d;
+}
+.phone-holder-text h2{
+    
+}
